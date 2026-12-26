@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What's For Dinner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <h1>What's For Dinner</h1>
+        <p>Your daily meal inspiration</p>
+      </div>
+      <nav class="nav">
+        <a href="#">Saved Recipes</a>
+        <a href="#">Recent</a>
+        <a href="#">Settings</a>
+        <a href="#" class="profile">
+          <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-4.jpg" alt="Profile">
+          <span>Profile</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <article class="card" id="recipe">
+      <div class="hero" id="hero"></div>
+      <div class="content">
+        <div class="meta-row">
+          <span class="badge" id="badge"></span>
+          <span class="rating"><span class="star">★</span> <strong id="rating"></strong> <span class="muted" id="reviews"></span></span>
+        </div>
+        <h2 id="title"></h2>
+        <p class="desc" id="desc"></p>
+        <div class="stats">
+          <div class="stat"><span class="label">Prep</span><strong id="prep"></strong></div>
+          <div class="stat"><span class="label">Cook</span><strong id="cook"></strong></div>
+          <div class="stat"><span class="label">Servings</span><strong id="servings"></strong></div>
+        </div>
+        <div class="notice" id="notice" hidden>
+          This recipe requires more than 45 minutes to prepare. Plan accordingly!
+        </div>
+        <section>
+          <h3>Ingredients</h3>
+          <ul class="ingredients" id="ingredients"></ul>
+        </section>
+        <section>
+          <h3>Instructions</h3>
+          <ol class="steps" id="steps"></ol>
+        </section>
+        <section>
+          <h3>Nutrition per serving</h3>
+          <div class="nutrition" id="nutrition"></div>
+        </section>
+        <div class="tip">
+          <strong>Chef's Tip</strong>
+          <p id="tip"></p>
+        </div>
+        <button class="btn" id="another" type="button">Try Another Recipe</button>
+      </div>
+    </article>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>

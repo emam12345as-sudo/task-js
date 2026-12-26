@@ -1,0 +1,99 @@
+@media (max-width: 900px) {
+  .nutrition { 
+    grid-template-columns: repeat(3, 1fr); 
+  }
+}
+@media (max-width: 768px) {
+  main { 
+    padding-top: 20px; 
+    padding-bottom: 32px; 
+  }
+  .hero { 
+    height: 260px; 
+    font-size: 80px; 
+  }
+  .content { 
+    padding: 24px; 
+  }
+  h2 { 
+    font-size: 26px; 
+  }
+  .nav { 
+    gap: 16px; 
+  }
+}
+@media (max-width: 560px) {
+  .container { 
+    padding: 0 12px; 
+  }
+  .topbar-inner { 
+  flex-direction: column; 
+  align-items: flex-start; 
+  gap: 10px; 
+  }
+  .nav {
+  width: 100%; 
+  justify-content: space-between; 
+  gap: 8px; 
+  }
+  .nav a { 
+    font-size: 13px; 
+  }
+  .profile img { 
+    width: 28px; 
+    height: 28px; 
+  }
+  .hero { 
+    height: 200px; 
+    font-size: 64px; 
+  }
+  .content { 
+    padding: 18px; 
+  }
+  .meta-row { 
+    flex-wrap: wrap; 
+  }
+  h2 { 
+    font-size: 22px; 
+  }
+  h3 { 
+    font-size: 17px; 
+  }
+  .stats { 
+    gap: 8px; 
+  }
+  .stat { 
+    padding: 10px 6px; 
+  }
+  .stat strong { 
+    font-size: 15px; 
+  }
+  .nutrition { 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 8px; 
+  }
+  .btn {
+    padding: 13px; 
+    font-size: 15px; 
+  }
+}
+@media (max-width: 400px) {
+  .brand h1 { 
+    font-size: 19px; 
+  }
+  .nav a { 
+    font-size: 12px; 
+  }
+  .profile span { 
+    display: none; 
+  }
+  .hero { 
+    height: 170px; 
+  }
+  .steps li { 
+    font-size: 14px; 
+  }
+  .ingredients li { 
+    font-size: 14px; 
+  }
+}
